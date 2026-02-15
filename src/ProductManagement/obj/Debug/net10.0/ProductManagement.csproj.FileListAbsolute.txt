@@ -1,0 +1,11 @@
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\bin\Debug\net10.0\ProductManagement.deps.json
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\bin\Debug\net10.0\ProductManagement.dll
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\bin\Debug\net10.0\ProductManagement.pdb
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.AssemblyInfoInputs.cache
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.AssemblyInfo.cs
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.csproj.CoreCompileInputs.cache
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.dll
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\refint\ProductManagement.dll
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ProductManagement.pdb
+C:\Users\18099\source\repos\PruebasUnitariasProductos\src\ProductManagement\obj\Debug\net10.0\ref\ProductManagement.dll
